@@ -1,7 +1,10 @@
-climate = "raining"
-if climate == "raining":
+print("press 1 for raining")
+print("press 2 for winter")
+choice= int(input("enter your choice:"))
+
+if choice == 1:
     print("use an umbrella!")
-elif climate == "winter":
+elif choice == 2:
     print("wear a coat!")
 else:
     print("enjoy the weather!")
